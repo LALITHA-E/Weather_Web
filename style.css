@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+
+  background-image:
+    linear-gradient(rgba(10, 20, 50, 0.55), rgba(99, 93, 105, 0.65)),
+    url("weather.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: black;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+
+  padding: 35px;
+  border-radius: 25px;
+
+  text-align: center;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.icon {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 15px;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 14px;
+
+  border: none;
+  border-radius: 10px;
+
+  outline: none;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 14px 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: white;
+  color: #1687d9;
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  transform: scale(1.05);
+}
+
+.weather-result {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.weather-result h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.temperature {
+  font-size: 55px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#description {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.weather-details {
+  display: flex;
+  justify-content: space-around;
+}
+
+.weather-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.weather-details span {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.weather-details small {
+  opacity: 0.8;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+@media (max-width: 500px) {
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+}
